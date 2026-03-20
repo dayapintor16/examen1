@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100vh;
+}
+
+body, main, .hero {
+    height: 100%;
+}
+
+.hero {
+    background: url(../imagenes/cafe2.jpg);
+    background-size: 100% 100%;
+    padding: 33px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center;
+    font-family: "montserrat";
+}
+
+.title {
+    justify-content: center;
+    align-items: center;
+    font-size: 1.9rem;
+    color: white;
+    padding: 33px;
+    width: 250;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    font-weight: 300;
+    font-size: 1.1rem;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.buton {
+    display: flex;
+    align-items: center;
+    justify-content: first baseline;
+    padding: 4px;
+    border-radius: 10%;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    color: beige;
+    padding: 33px;
+    border-radius: 10%;
+}
